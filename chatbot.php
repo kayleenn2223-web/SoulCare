@@ -5,7 +5,7 @@ require_once "config.php"; // Needed for session check and potentially user deta
 ?>
 
         <header class="page-header">
-            <h1>AI Sahabat Curhat Anda</h1>
+            <h1>SoulCare AI</h1>
             <p>Bicaralah tentang apa saja. Saya di sini untuk mendengarkan.</p>
         </header>
 
